@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aradhya Developers</title>
+    <meta
+      name="description"
+      content="Modern web solutions crafted with care for startups and businesses."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <a class="brand" href="#home">Aradhya Developers</a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <section class="hero-content" id="home">
+        <div>
+          <p class="eyebrow">Creative digital experiences</p>
+          <h1>We build websites that turn visitors into customers.</h1>
+          <p class="hero-text">
+            From stunning landing pages to full business websites, we also deliver
+            trusted cybersecurity solutions that protect your digital presence and data.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="contact.html">Get Started</a>
+            <a class="btn btn-secondary" href="services.html">Explore Services</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Developer workspace preview">
+          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Developers collaborating around a laptop" />
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About us</p>
+          <h2>Built for ambitious brands.</h2>
+        </div>
+        <p class="section-text">
+          We partner with startups and growing businesses to create sleek websites that look
+          great and perform even better. Every element is designed with clarity, speed, and
+          trust in mind.
+        </p>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>Everything your web presence needs.</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="icon-badge">⚡</div>
+            <h3>Landing Pages</h3>
+            <p>High-converting pages built to introduce your brand and drive action.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge">💼</div>
+            <h3>Business Websites</h3>
+            <p>Professional websites for companies that want a polished online presence.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge">🎨</div>
+            <h3>UI Enhancements</h3>
+            <p>Refined interfaces that feel smooth, modern, and intuitive.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge">🛡️</div>
+            <h3>Cyber Security</h3>
+            <p>Practical security services to safeguard your systems, users, and data.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section team-section" id="team">
+        <div class="section-heading">
+          <p class="eyebrow">Our team</p>
+          <h2>Meet the people building your next idea.</h2>
+        </div>
+        <div class="team-grid two-members">
+          <article class="team-card">
+            <img src="team-member-1.svg" alt="Portrait of the founder" />
+            <h3>Kiran N Aradhya</h3>
+            <p>Founder & Company Strategist</p>
+          </article>
+          <article class="team-card">
+            <img src="team-member-2.svg" alt="Portrait of the lead developer" />
+            <h3>Vanajakshi</h3>
+            <p>Chief Development Officer</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s create something great.</h2>
+        </div>
+        <form class="contact-form">
+          <input name="name" type="text" placeholder="Your name" required />
+          <input name="email" type="email" placeholder="Your email" required />
+          <textarea name="message" rows="5" placeholder="Tell us about your project" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Aradhya Developers. All rights reserved.</p>
+    </footer>
+
+    <div class="chatbot-widget" id="chatbotWidget">
+      <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat support">
+        💬
+      </button>
+      <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header">
+          <h3>AI Support</h3>
+          <button id="chatbotClose" aria-label="Close chat">×</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+          <div class="message bot">Hello! I can help with services, pricing, or cybersecurity questions.</div>
+        </div>
+        <form class="chatbot-form" id="chatbotForm">
+          <input id="chatbotInput" type="text" placeholder="Ask something..." required />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="32" fill="#081120"/>
+  <rect x="44" y="54" width="552" height="372" rx="28" fill="#0F1F35" stroke="#26405D" stroke-width="3"/>
+  <rect x="85" y="102" width="220" height="128" rx="18" fill="#0B1728" stroke="#3B8CFF" stroke-width="2"/>
+  <rect x="105" y="125" width="94" height="12" rx="6" fill="#6EE7F9"/>
+  <rect x="105" y="149" width="144" height="10" rx="5" fill="#C7D2FE"/>
+  <rect x="105" y="171" width="120" height="10" rx="5" fill="#C7D2FE"/>
+  <rect x="333" y="100" width="218" height="132" rx="18" fill="#111F33" stroke="#2C466D" stroke-width="2"/>
+  <rect x="352" y="122" width="92" height="10" rx="5" fill="#4F8CFF"/>
+  <rect x="352" y="144" width="145" height="10" rx="5" fill="#67E8F9"/>
+  <rect x="352" y="166" width="110" height="10" rx="5" fill="#C7D2FE"/>
+  <circle cx="220" cy="304" r="82" fill="#152A42"/>
+  <circle cx="220" cy="266" r="34" fill="#F8D7B3"/>
+  <path d="M164 346C164 310 193 286 220 286C247 286 276 310 276 346V360H164V346Z" fill="#4F8CFF"/>
+  <rect x="176" y="330" width="92" height="54" rx="16" fill="#0C1527"/>
+  <rect x="334" y="278" width="170" height="110" rx="20" fill="#0C1527" stroke="#385B84" stroke-width="2"/>
+  <rect x="356" y="301" width="70" height="10" rx="5" fill="#5EEAD4"/>
+  <rect x="356" y="323" width="122" height="10" rx="5" fill="#C7D2FE"/>
+  <rect x="356" y="345" width="90" height="10" rx="5" fill="#C7D2FE"/>
+  <circle cx="498" cy="132" r="42" fill="#11243E" stroke="#4F8CFF" stroke-width="3"/>
+  <path d="M480 132L493 145L516 122" stroke="#6EE7F9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="126" cy="76" r="10" fill="#4F8CFF"/>
+  <circle cx="154" cy="76" r="10" fill="#67E8F9"/>
+  <circle cx="182" cy="76" r="10" fill="#8B5CF6"/>
+</svg>
